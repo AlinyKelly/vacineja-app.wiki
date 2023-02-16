@@ -1,0 +1,1 @@
+Este projeto esta sobe a licença [MIT](./LICENSE).
